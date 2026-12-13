@@ -28,8 +28,6 @@ Entre as funcionalidades previstas para a plataforma, destacam-se:
 
 ## Tecnologias utilizadas
 
-As principais tecnologias utilizadas no desenvolvimento são:
-
 | Tecnologia | Aplicação |
 |---|---|
 | HTML5 | Estrutura das interfaces |
@@ -38,32 +36,25 @@ As principais tecnologias utilizadas no desenvolvimento são:
 | Python | Desenvolvimento do backend |
 | Django | Framework de desenvolvimento web |
 | Django REST Framework | Construção da API REST |
+| JWT | Autenticação e autorização baseada em tokens |
 | Git | Controle de versão |
 | GitHub | Hospedagem do código e colaboração |
 
 ## Estrutura do projeto
 
-O projeto está organizado para separar os diferentes componentes da aplicação.
+O repositório está organizado para reunir os componentes da aplicação e sua documentação.
 
 ```text
 estoqueia/
 │
-├── frontend/
-│   ├── assets/
-│   │   ├── css/
-│   │   ├── js/
-│   │   └── images/
-│   │
-│   └── pages/
+├── estoqueia/          # Código da aplicação
 │
-├── backend/
-│
-├── docs/
-│
-└── README.md
+├── .env.example        # Modelo de variáveis de ambiente
+├── .gitignore          # Arquivos ignorados pelo Git
+└── README.md           # Documentação do projeto
 ```
 
-*A estrutura poderá ser atualizada conforme a evolução do desenvolvimento.*
+A estrutura interna da aplicação poderá ser detalhada conforme a evolução do desenvolvimento.
 
 ## Desenvolvimento e colaboração
 
@@ -72,6 +63,22 @@ O Estoqueia é um projeto em desenvolvimento colaborativo.
 A organização do código e o controle de versões são realizados por meio do Git e do GitHub, permitindo que diferentes integrantes contribuam para a evolução da aplicação.
 
 Contribuições, sugestões e melhorias são bem-vindas.
+
+### Como contribuir
+
+1. Faça um fork do repositório ou solicite acesso para colaborar diretamente.
+2. Clone o repositório para sua máquina.
+3. Crie uma branch para sua contribuição.
+4. Realize as alterações necessárias.
+5. Faça um commit descrevendo suas modificações.
+6. Envie suas alterações por meio de um Pull Request.
+
+Sugestão de nomenclatura para branches:
+
+- `feature/` — novas funcionalidades.
+- `fix/` — correções de erros.
+- `docs/` — alterações na documentação.
+- `refactor/` — melhorias na organização do código.
 
 ## Objetivos do projeto
 
