@@ -1,0 +1,92 @@
+# Estoqueia
+
+**Sistema de gerenciamento e controle de estoque.**
+
+O Estoqueia é uma aplicação web desenvolvida com o objetivo de simplificar o gerenciamento de estoques, permitindo que empresas organizem seus produtos, acompanhem movimentações e monitorem suas operações de maneira centralizada.
+
+O projeto busca oferecer uma solução intuitiva, organizada e acessível, contribuindo para uma gestão de estoque mais eficiente.
+
+---
+
+## Sobre o projeto
+
+O Estoqueia tem como propósito auxiliar empresas no controle de seus estoques, reduzindo dificuldades relacionadas ao acompanhamento de produtos, entradas, saídas e fornecedores.
+
+A plataforma está sendo desenvolvida com uma arquitetura baseada na separação entre frontend e backend, utilizando tecnologias voltadas ao desenvolvimento de aplicações web.
+
+## Funcionalidades
+
+Entre as funcionalidades previstas para a plataforma, destacam-se:
+
+- **Dashboard:** visualização de indicadores e informações gerais do estoque.
+- **Gerenciamento de produtos:** cadastro, consulta, edição e exclusão de produtos.
+- **Controle de estoque:** acompanhamento das quantidades disponíveis.
+- **Movimentações:** registro e acompanhamento de entradas e saídas.
+- **Fornecedores:** gerenciamento das informações dos fornecedores.
+- **Relatórios:** apresentação de informações e indicadores relacionados ao estoque.
+- **Configurações:** gerenciamento das preferências da aplicação.
+
+## Tecnologias utilizadas
+
+As principais tecnologias utilizadas no desenvolvimento são:
+
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estrutura das interfaces |
+| CSS3 | Estilização e responsividade |
+| JavaScript | Interatividade e funcionalidades do frontend |
+| Python | Desenvolvimento do backend |
+| Django | Framework de desenvolvimento web |
+| Django REST Framework | Construção da API REST |
+| Git | Controle de versão |
+| GitHub | Hospedagem do código e colaboração |
+
+## Estrutura do projeto
+
+O projeto está organizado para separar os diferentes componentes da aplicação.
+
+```text
+estoqueia/
+│
+├── frontend/
+│   ├── assets/
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── images/
+│   │
+│   └── pages/
+│
+├── backend/
+│
+├── docs/
+│
+└── README.md
+```
+
+*A estrutura poderá ser atualizada conforme a evolução do desenvolvimento.*
+
+## Desenvolvimento e colaboração
+
+O Estoqueia é um projeto em desenvolvimento colaborativo.
+
+A organização do código e o controle de versões são realizados por meio do Git e do GitHub, permitindo que diferentes integrantes contribuam para a evolução da aplicação.
+
+Contribuições, sugestões e melhorias são bem-vindas.
+
+## Objetivos do projeto
+
+- Desenvolver uma aplicação web para gerenciamento de estoque.
+- Aplicar conceitos de engenharia de software e desenvolvimento web.
+- Integrar tecnologias de frontend e backend.
+- Proporcionar uma experiência de utilização simples e intuitiva.
+- Desenvolver uma solução com potencial de utilização em ambientes empresariais.
+
+## Status do projeto
+
+**Em desenvolvimento.**
+
+Novas funcionalidades, melhorias e atualizações serão incorporadas ao longo do desenvolvimento.
+
+---
+
+**Estoqueia** — Simplificando o gerenciamento de estoque.
